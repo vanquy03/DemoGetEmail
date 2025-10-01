@@ -1,0 +1,6 @@
+# Thư mục tạm thời và đầu ra biên dịch
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+.vs/
